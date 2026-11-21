@@ -1,3 +1,42 @@
+Conceitos básicos
+
+1- Splash Screen
+2- Menu superior / Status Bar
+3- Oque são os workspaces: Sistema de abas
+4- Areas: Dividindo a tela em vários pedaços 
+5- Editores: Header >> Editor Type Menu
+3D Viewport / Viewport / Timeline / Outliner / Properties
+Toolbar / Sidebar 
+----------------------------------------------------
+Navegando no ambiente 3D:
+
+Orbit -> Scrool pressionado
+Zoom -> Rolando Scrool / Ctrl + Scrool pressionado
+Pan -> Shift + Scrool pressionado
+
+View >> Frame All / Frame Selected
+Shift + C / Home: Posiciona a tela no ponto Inicial;
+. : posiciona a tela no item com seleção;
+
+Vista ortográfica e vista perspectiva (Natural)
+Vista Ortográfica (5 do NumPad)
+Edit >> Preferences >> Navigation >> Orbit around Selection
+
+View >> Viewpoint >> Atalhos com Numpad
+Atalho para navegar entre as Viewpoints: Segura o alt e arrasta com scrool
+Edit >> Preferences >> Input >> Emulated numpad
+-------------------------------------------------------
+Selecionando um objeto:
+Select box e clicando (B) (B+Scrool);
+Select Circle (Pivô) (C) (C+Scrool);
+Select Lasso
+Tweak: Arrastar e mover
+Shift para multiplas seleções;
+A : Seleciona todos os objetos da cena
+Alt+A / AA: Limpar seleção
+Ou pelo outliner (Ctrl e Shift)
+-------------------------------------------------------
+Modificando um objeto: 
 G Utilizamos para Mover o Objeto
 S Utilizamos para Dimensionar o Objeto
 R Utilizamos para Rotacionar Objeto
@@ -6,21 +45,84 @@ Y Utilizamos para mover o Objeto para frente o para trás
 X Utilizamos para mover o Objeto para os lados
 Z Utilizamos para mover o Objeto para Cima e para baixo
 
-Shift + C: Posiciona o cursor no ponto Inicial;
+N Abre a sidebar: as opções de tranformação;
+Editor Properties >> Object
+------------------------------------------------------------
+Opções importantes:
+Ctrl+Z / Ctrl+Shift+Z
+Edit >> Preferences >> System >> Undo Steps
+
+Reset all to default values
+Object >> Clear >> Rotate / Location / Scale
+Alt + R / Alt + G / Alt + S
+
+Object >> Apply >> 
+Ctrl + A
+
+Deletando um objeto: Delete / X
 Shift + D: Duplica um objeto;
+
+Repeat Last: Menu Edit (Shift + R); 
+----------------------------------------------------------
+Adicionando uma forma geométrica
+1- Menu Add
 Shift + A: Abre as opções de criação de objetos;
-N Abre as opções de tranformação;
 
-Collection;
+3D Cursor:
+Shift + botão direito do mouse muda o local
+Ou na Sidebar (n) vá em View e posicione numericamente;
+Shift + C: reseta o 3D Cursor
+
+2- Toolbar
+Uv sphere -> Polígonos retangulares;
+Ico sphere -> Polígonos triangulares;
+
+3- Painel de propriedades imediatas;
+----------------------------------------------------------
+Aula 2:
+Métodos de visualização:
+Solid / Wireframe / Look dev / Rendered
+Viewport shading options:
+Studio / MatCap / Flat
+Shadows
+X-Ray
+Atalho: Z
+
+Viewport overlays menu;
+----------------------------------------------------------
 Modificadores;
-
-Vista Ortográfica (5 do NumPad)
+Deform >> Simple Deform
+Generate >> Array
+----------------------------------------------------------
+Startup File;
+File >> Defaults >> 
+Save startup file;
+Load Factory Settings;
+----------------------------------------------------------
+Outliners: Collections;
+Organizar e mostrar filtros;
+Atalho M para mover uma peça para a Collection
+----------------------------------------------------------
+Quick favorites Menu;
+Atalho: Q
+Botão direito em cima do comando e Add to Quick favorite;
+----------------------------------------------------------
+Edit >> Preferences >> Get Extensions / Add-ons
+Extra Mesh Objects
+https://extensions.blender.org
+----------------------------------------------------------
+Squad
+----------------------------------------------------------
+Aula 3:
 Ctrl + Tab alterna entre vários modos (Object Mode / Edit Mode)
 Tab alterna no modo que estivermos e o Edit Mode
 
 Vértices / Arestas / Faces
 1 / 2 / 3
 
+G/R/S transformam, vértices, arestas e faces;
+-------------------------------------------------------------
+Seleção:
 No modo Edit:
 A Seleciona tudo;
 AA rapidamente tira a seleção ou Alt A
@@ -33,9 +135,12 @@ Segura o Alt e Clica nos Vértices, Arestas ou Faces; Posso combinar com Shift;
 Ctrl e Alt Pressionados podemos selecionar Arestas paralelas
 Clica em alguma parte do objeto, segura o Ctrl e clica em outro mais longe, vai selecionar todo aquele espaço entre as duas regiões clicadas;
 
+L seleciona uma área completa que não esteja conectada;
 --------------------------------------------------------------------
-Inserindo Arestas, Vértices e Faces:
+Modeling workspace
+--------------------------------------------------------------------
 
+Inserindo Arestas, Vértices e Faces:
 Ferramenta Loop Cut (Ctrl R)
 Após a inserção podemos editar os parâmetros no painel de propriedades na parte de baixo;
 Número de cortes;
@@ -58,13 +163,6 @@ Em Edge temos o subdivice que pega as arestas selecionadas e subdivide ela em ma
 ------------------------------------------------------------------------
 Apagando partes da Geometria:
 Delete / Dissolve (Ctrl Delete / Ctrl X)
-
-------------------------------------------------------------------------
-Juntando Elementos
-Object >> Join (Ctrl J)
-
-Separando Elementos
-Mesh >> Separate >> Selection
 ------------------------------------------------------------------------
 Extrude (E)
 Temos algumas opções de extrude, elas servem para você afundar ou levantar alguma face do objeto;
@@ -74,6 +172,7 @@ Para inserir novos polígonos
 ------------------------------------------------------------------------
 Modelando um Armário
 ------------------------------------------------------------------------
+AULA 4
 Bevel, bridge e Fill
 
 Após aplicar o Bevel ("Arredondamento das arestas")
@@ -114,11 +213,15 @@ Selecione a face superior da caneca
 Use o inset para criar uma circunferência que será nossa borda
 Extrude até o fundo para abrir o espaço de armazenamento líquido da caneca;
 --------------------------------------
-Fazer o Shade Smooth e o Shade Auto Smooth
+Fazer o Shade Smooth e o Shade Auto Smooth Menu Face: Ctrl F
+Mark sharp: Menu Ctrl E
+------------------------------------------------------------------------
+Juntando Elementos
+Object >> Join (Ctrl J)
+
+Separando Elementos (P)
 --------------------------------------
 Demonstração das outras 6 ferramentas
---------------------------------------
-Ferramenta Polybuild
 --------------------------------------
 Separando e soldando os vértices de um objeto
 --------------------------------------
@@ -129,8 +232,13 @@ Aplicando os valores que forem escalados
 Proportional editing: Podemos fazer uma modelagem de forma mais suave e que
 pode influenciar outros objetos em volta;
 --------------------------------------
-Removendo vértices sobrepostos (Merge no Menu Vértices)
+Removendo vértices sobrepostos: Selecione todo o objeto >> Merge no Menu Vértices >> By Distance
 --------------------------------------
-Removendo arestas soltas: Select >> Loose Geometry >> Delete Edges
+Removendo arestas soltas: Select >> Select All By trait >> Loose Geometry >> Delete Edges
 --------------------------------------
-Removendo Faces internas: Select >> Select All by trait >> Interior Faces
+Inserindo Faces internas: Vertex >> New Edge/Face from Vertices
+Removendo Faces internas: Select >> Select All by trait >> Interior Faces >> Delete Faces
+--------------------------------------
+Extrudando Vértices, Arestas e Ferramenta Polybuild
+--------------------------------------
+Pintura das peças
