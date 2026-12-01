@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f1f5f9;
+            color: #1e293b;
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            width: min(100%, 440px);
+            padding: 32px;
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+        }
+
+        h1 {
+            margin: 0 0 24px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        form {
+            display: grid;
+            gap: 16px;
+        }
+
+        .campo label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .campo input,
+        .campo select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font: inherit;
+        }
+
+        .sexo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sexo label {
+            font-size: 14px;
+        }
+
+        button {
+            padding: 11px;
+            border: 0;
+            border-radius: 6px;
+            background: #2563eb;
+            color: #fff;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="card">
+        <h1>Formulário</h1>
+        <form action="dados.php" method="POST">
+            <div class="campo">
+                <label for="nome">Nome:</label>
+                <input name="nome" id="nome" type="text" placeholder="ex: Marcos">
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail:</label>
+                <input name="email" id="email" type="email" placeholder="ex: marcos@gmail.com">
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha:</label>
+                <input name="senha" id="senha" type="password" placeholder="ex: 123456">
+            </div>
+
+            <div class="campo">
+                <label for="idade">Idade:</label>
+                <input name="idade" id="idade" type="number" placeholder="ex: 18" step="1">
+            </div>
+
+            <div class="sexo">
+                <input type="radio" name="sexo" id="masculino" value="masculino">
+                <label for="masculino">Masculino</label>
+            </div>
+
+            <div class="campo">
+                <label for="endereco">Endereço:</label>
+                <input name="endereco" id="endereco" type="text" placeholder="ex: Rua das Flores, 123">
+            </div>
+
+            <div class="campo">
+                <label for="paisdeorigem">País de Origem:</label>
+                <input name="paisdeorigem" id="paisdeorigem" type="text" placeholder="ex: Brasil">
+            </div>
+
+            <div class="campo">
+                <label for="interesse">Qual é o seu interesse?</label>
+                <select name="interesse" id="interesse" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="cultura">Cultura</option>
+                    <option value="historia">História</option>
+                    <option value="comida">Comida</option>
+                    <option value="outros">Outros</option>
+                </select>
+            </div>
+
+            <button type="submit">Calcular</button>
+        </form>
+    </main>
+
+</body>
+</html>

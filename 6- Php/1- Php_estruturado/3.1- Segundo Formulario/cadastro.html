@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="card">
+        <h1>Formulário</h1>
+        <form action="dados.php" method="POST">
+            <div class="campo">
+                <label for="nome">Nome:</label>
+                <input name="nome" id="nome" type="text" placeholder="ex: Marcos">
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail:</label>
+                <input name="email" id="email" type="email" placeholder="ex: marcos@gmail.com">
+            </div>
+
+            <div class="campo">
+                <label for="senha">Senha:</label>
+                <input name="senha" id="senha" type="password" placeholder="ex: 123456">
+            </div>
+
+            <div class="campo">
+                <label for="idade">Idade:</label>
+                <input name="idade" id="idade" type="number" placeholder="ex: 18" step="1" min="0" max="120">
+            </div>
+
+            <div class="campo">
+                <span class="rotulo">Sexo:</span>
+                <div class="sexo">
+                    <label for="masculino">
+                    <input type="radio" name="sexo" id="masculino" value="masculino"> Masculino</label>
+                    <label for="feminino">
+                    <input type="radio" name="sexo" id="feminino" value="feminino"> Feminino</label>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="endereco">Endereço:</label>
+                <input name="endereco" id="endereco" type="text" placeholder="ex: Rua das Flores, 123">
+            </div>
+
+            <div class="campo">
+                <label for="paisdeorigem">País de Origem:</label>
+                <input name="paisdeorigem" id="paisdeorigem" type="text" placeholder="ex: Brasil">
+            </div>
+
+            <div class="campo">
+                <label for="interesse">Qual é o seu interesse?</label>
+                <select name="interesse" id="interesse" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option value="cultura">Cultura</option>
+                    <option value="historia">História</option>
+                    <option value="comida">Comida</option>
+                    <option value="outros">Outros</option>
+                </select>
+            </div>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

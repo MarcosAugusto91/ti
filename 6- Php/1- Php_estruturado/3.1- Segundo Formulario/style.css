@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: min(100%, 440px);
+    padding: 32px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+}
+
+h1 {
+    margin: 0 0 24px;
+    text-align: center;
+    font-size: 24px;
+}
+
+form {
+    display: grid;
+    gap: 16px;
+}
+
+.campo label,
+.rotulo {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.campo input:not([type="radio"]),
+.campo select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.sexo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.sexo label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.sexo input[type="radio"] {
+    margin: 0;
+}
+
+button {
+    margin-top: 12px;
+    padding: 11px;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
